@@ -1,0 +1,5 @@
+venv/
+fastapi-loyiha/
+__pycache__/
+*.db
+*.dp

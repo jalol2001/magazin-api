@@ -30,4 +30,7 @@ def ozgartirish(id: int ,m:Mahsulot):
 def ochirish(id:int):
     sorov("DELETE FROM mahsulot WHERE id=?",(id,))
     return {"xabar":"Ochirish"}
-
+@app.get("/mahsulotlar/{id}")
+def bittasi(id:int):
+    return sorov("SELECT*FROM mahsulot WHERE id=?",(id,))
+ 

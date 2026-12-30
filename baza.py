@@ -28,6 +28,6 @@ def ozgartirish(id: int ,m:Mahsulot):
     return m
 @app.delete("/mahsulotlar/{id}")
 def ochirish(id:int):
-    sorov("DELETA FROM mahsulot WHERE id=?",(id,))
+    sorov("DELETE FROM mahsulot WHERE id=?",(id,))
     return {"xabar":"Ochirish"}
 
